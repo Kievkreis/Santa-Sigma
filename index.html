@@ -854,6 +854,10 @@ header{z-index:9;background:rgba(4,12,32,.42);-webkit-backdrop-filter:blur(16px)
 /* v35 hero subtitle without a one-word last line */
 .hsub{text-wrap:balance}
 
+/* v36 English headline a little bigger (Latin set is narrower than Cyrillic) */
+html[lang="en"] .hero h1{font-size:min(6vw,11.4vh)}
+@media (max-aspect-ratio:1/1){html[lang="en"] .hero h1{font-size:clamp(36px,10.600vw,50px)}}
+
 /* v34 music credit note */
 .mcred{position:fixed;right:16px;top:calc(var(--hh,72px) + 12px);z-index:12;display:flex;gap:12px;align-items:flex-start;max-width:min(340px,calc(100vw - 32px));padding:12px 16px;border:1px solid rgba(255,255,255,.2);border-radius:2px;background:rgba(4,12,32,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:rgba(255,255,255,.78);font-size:13px;line-height:1.45;opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .4s ease,transform .4s ease}
 .mcred.on{opacity:1;transform:none;pointer-events:auto}
