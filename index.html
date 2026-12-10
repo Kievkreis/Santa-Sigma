@@ -851,6 +851,9 @@ header{z-index:9;background:rgba(4,12,32,.42);-webkit-backdrop-filter:blur(16px)
 /* v33: chat and subtitles buttons removed */
 #chatb,#ccb{display:none!important}
 
+/* v35 hero subtitle without a one-word last line */
+.hsub{text-wrap:balance}
+
 /* v34 music credit note */
 .mcred{position:fixed;right:16px;top:calc(var(--hh,72px) + 12px);z-index:12;display:flex;gap:12px;align-items:flex-start;max-width:min(340px,calc(100vw - 32px));padding:12px 16px;border:1px solid rgba(255,255,255,.2);border-radius:2px;background:rgba(4,12,32,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:rgba(255,255,255,.78);font-size:13px;line-height:1.45;opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .4s ease,transform .4s ease}
 .mcred.on{opacity:1;transform:none;pointer-events:auto}
@@ -925,7 +928,7 @@ header{z-index:9;background:rgba(4,12,32,.42);-webkit-backdrop-filter:blur(16px)
       <div class="pgrp"><p class="pgl">Бажання <small>приклад для демо</small></p><ul class="chips wish" id="pcw"></ul></div>
       <p class="psig">З теплом,<b>Санта Клаус</b><span>і ваші друзі з Sigma Software</span></p>
     </div></div></article>
-  <div class="pcb"><div class="pcs" role="group" aria-label="Папір листівки"><span>Папір</span><button type="button" data-s="snow" aria-pressed="true" aria-label="Білий" title="Білий"><i></i></button><button type="button" data-s="night" aria-pressed="false" aria-label="Нічний" title="Нічний"><i></i></button><button type="button" data-s="red" aria-pressed="false" aria-label="Червоний" title="Червоний"><i></i></button></div>
+  <div class="pcb"><div class="pcs" role="group" aria-label="Папір листівки"><span>Папір</span><button type="button" data-s="snow" aria-pressed="true" aria-label="Білий" title="Білий"><i></i></button><button type="button" data-s="red" aria-pressed="false" aria-label="Червоний" title="Червоний"><i></i></button></div>
     <button class="pcback" id="pcclose" type="button">На початок<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h14M11.5 4.5 17 10l-5.500 5.500" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
 </div></div>
 <canvas id="fx" aria-hidden="true"></canvas>
