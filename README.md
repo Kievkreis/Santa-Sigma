@@ -17,6 +17,8 @@
 | `mk-talk.mp4` | Відео персонажа: говорить |
 | `mk-greet.mp4` | Відео персонажа: вітається |
 | `room.jpg` | Кімната для розмови |
+| `music-carol.mp3` | Музика: Carol of the Bells — Audionautix / Jason Shaw, CC BY 4.0 |
+| `music-wewish.mp3` | Музика: We Wish You a Merry Christmas — Kevin MacLeod, CC BY 3.0 |
 | `mk.webp` | Персонаж для листівки, прозоре тло |
 | `g5.webp` | Куля 1, синя основа |
 | `g6.webp` | Куля 2, дерев'яна основа |
@@ -71,3 +73,8 @@ python3 -m http.server 8080
 - Sigma Sans не має кирилиці, український текст набрано шрифтом Roboto.
 
 Кольорові смужки та льодяник у шкалі «Магія» адаптовано з Peppermint Range Slider (Jon Kantner, CodePen).
+
+Музика (вмикається кнопкою з нотою, грає по черзі):
+- `music-carol.mp3` — «Carol of the Bells», Audionautix / Jason Shaw (audionautix.com), ліцензія CC BY 4.0.
+- `music-wewish.mp3` — «We Wish You a Merry Christmas», Kevin MacLeod (incompetech.com), ліцензія CC BY 3.0.
+Обидві ліцензії вимагають указувати автора: сайт показує підпис із назвою, автором і ліцензією, коли починається кожен трек.

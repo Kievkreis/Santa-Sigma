@@ -850,10 +850,18 @@ header{z-index:9;background:rgba(4,12,32,.42);-webkit-backdrop-filter:blur(16px)
 
 /* v33: chat and subtitles buttons removed */
 #chatb,#ccb{display:none!important}
+
+/* v34 music credit note */
+.mcred{position:fixed;right:16px;top:calc(var(--hh,72px) + 12px);z-index:12;display:flex;gap:12px;align-items:flex-start;max-width:min(340px,calc(100vw - 32px));padding:12px 16px;border:1px solid rgba(255,255,255,.2);border-radius:2px;background:rgba(4,12,32,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:rgba(255,255,255,.78);font-size:13px;line-height:1.45;opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .4s ease,transform .4s ease}
+.mcred.on{opacity:1;transform:none;pointer-events:auto}
+.mcred b{font-weight:400;color:#fff}
+.mcred a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.mcred .mcn{font-size:18px;line-height:1;color:#ffd98a}
+@media (max-width:600px){.mcred{top:68px;right:12px}}
 </style>
 </head>
 <body>
-<div class="pre" id="pre" aria-hidden="true"><div class="prei"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20"/><path d="M19 8l5 5 5-5M19 40l5-5 5 5M8 20l7 2-2-7M40 28l-7-2 2 7M8 28l7-2-2 7M40 20l-7 2 2-7"/></g></svg><p>Готуємо магію…</p></div></div><div class="kid" id="kid" role="dialog" aria-modal="true" aria-labelledby="kidh" hidden><div class="kidc"><div class="garland" id="kgar" aria-hidden="true"></div><h2 id="kidh">Покличте дитину</h2><p class="ksub">Коли дитина буде поруч, натисніть кнопку нижче. Далі вона сама потрясе кулю і поговорить із Санта Клаусом.</p><p class="ktip"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.6"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.6"/></svg><span>Увімкніть звук. Найкраще говорити в тихій кімнаті або в навушниках.</span></p><button class="btn" id="kgo" type="button"><span>Дитина поруч — почати</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h14M11.5 4.5 17 10l-5.500 5.500" stroke="currentColor" stroke-width="1.5"/></svg></button><button class="kback" id="kback" type="button">Назад до анкети</button></div></div>
+<div class="mcred" id="mcred" role="status" aria-live="polite"></div><div class="pre" id="pre" aria-hidden="true"><div class="prei"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20"/><path d="M19 8l5 5 5-5M19 40l5-5 5 5M8 20l7 2-2-7M40 28l-7-2 2 7M8 28l7-2-2 7M40 20l-7 2 2-7"/></g></svg><p>Готуємо магію…</p></div></div><div class="kid" id="kid" role="dialog" aria-modal="true" aria-labelledby="kidh" hidden><div class="kidc"><div class="garland" id="kgar" aria-hidden="true"></div><h2 id="kidh">Покличте дитину</h2><p class="ksub">Коли дитина буде поруч, натисніть кнопку нижче. Далі вона сама потрясе кулю і поговорить із Санта Клаусом.</p><p class="ktip"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.6"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.6"/></svg><span>Увімкніть звук. Найкраще говорити в тихій кімнаті або в навушниках.</span></p><button class="btn" id="kgo" type="button"><span>Дитина поруч — почати</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h14M11.5 4.5 17 10l-5.500 5.500" stroke="currentColor" stroke-width="1.5"/></svg></button><button class="kback" id="kback" type="button">Назад до анкети</button></div></div>
 <div class="page home" id="page">
   <div class="sigmas" aria-hidden="true"><i style="left:4%;top:31%;width:22px;--d:3.1s;--o:0s"><svg viewBox="0 0 41 40" fill="none" aria-hidden="true"><g id="sgm"></g><defs><linearGradient id="sb0_5111_9971" x1="28.3541" y1="13.0943" x2="35.1294" y2="25.0052" gradientUnits="userSpaceOnUse"><stop stop-color="#7C7C7B"></stop><stop offset="0.27" stop-color="#5B5B5A"></stop><stop offset="0.56" stop-color="#40403F"></stop><stop offset="0.81" stop-color="#30302F"></stop><stop offset="1" stop-color="#2A2A29"></stop></linearGradient><linearGradient id="sb1_5111_9971" x1="19.0336" y1="18.3232" x2="24.2515" y2="27.495" gradientUnits="userSpaceOnUse"><stop stop-color="#9C1006"></stop><stop offset="0.08" stop-color="#951005"></stop><stop offset="0.44" stop-color="#7A0E02"></stop><stop offset="0.76" stop-color="#6A0C01"></stop><stop offset="1" stop-color="#640C00"></stop></linearGradient></defs></svg></i><i style="left:94.5%;top:24%;width:18px;--d:3.8s;--o:-1s"><svg viewBox="0 0 41 40"><use href="#sgm"/></svg></i><i style="left:90%;top:56%;width:14px;--d:4.4s;--o:-2s"><svg viewBox="0 0 41 40"><use href="#sgm"/></svg></i><i style="left:3%;top:55%;width:14px;--d:3.5s;--o:-0.7s"><svg viewBox="0 0 41 40"><use href="#sgm"/></svg></i><i style="left:63%;top:10.5%;width:12px;--d:4.1s;--o:-1.6s"><svg viewBox="0 0 41 40"><use href="#sgm"/></svg></i></div><div class="scene" aria-hidden="true"><i style="left:7.8%;top:86.6%;--d:2.7s"></i><i style="left:7.2%;top:89.8%;--d:3.4s;--o:-1s"></i><i style="left:13.9%;top:91%;--d:4.1s;--o:-2s"></i><i style="left:18.9%;top:90.4%;--d:3.1s;--o:-.5s"></i><i style="left:82.2%;top:89%;--d:3.7s;--o:-1.5s"></i></div>
   <canvas id="sky" aria-hidden="true"></canvas>
@@ -1121,7 +1129,7 @@ var page=document.getElementById("page"),stage=document.querySelector(".stage"),
 var nameI=document.getElementById("name"),fN=document.getElementById("f-name"),age=document.getElementById("age");
 for(var y=3;y<=16;y++){var o=document.createElement("option");o.value=y;o.textContent=y+(y===16?t9n(" і старше"):"");age.appendChild(o);}
 function later(f,ms){callT.push(setTimeout(f,ms));}
-function setState(s){state=s;if(window.mkOn)mkOn(s);if(s==="call"){[30,300,900,1600].forEach(function(ms){setTimeout(sizeFig,ms);});}page.scrollTop=0;if(s!=="shake"){pend=s==="call"?pend:null;}look=0;brow.t=0;page.className="page "+s+(gCur?" warm":"");document.getElementById("formv").setAttribute("aria-hidden",String(s!=="home"));document.getElementById("shakev").setAttribute("aria-hidden",String(s!=="shake"));document.getElementById("callv").setAttribute("aria-hidden",String(s!=="call"));
+function setState(s){state=s;if(window.mkOn)mkOn(s);if(window.musDuck)musDuck(s);if(s==="call"){[30,300,900,1600].forEach(function(ms){setTimeout(sizeFig,ms);});}page.scrollTop=0;if(s!=="shake"){pend=s==="call"?pend:null;}look=0;brow.t=0;page.className="page "+s+(gCur?" warm":"");document.getElementById("formv").setAttribute("aria-hidden",String(s!=="home"));document.getElementById("shakev").setAttribute("aria-hidden",String(s!=="shake"));document.getElementById("callv").setAttribute("aria-hidden",String(s!=="call"));
   if(s==="call")nt.insertBefore(stage,nt.firstChild);else if(stage.parentNode!==homeP)homeP.insertBefore(stage,homeNext);
   if(s!=="call"){callT.forEach(clearTimeout);callT=[];clearInterval(tick);speaking=false;capt.textContent="";msgs.textContent="";nt.classList.remove("talk");}
   setTimeout(size,30);}
@@ -1166,8 +1174,8 @@ function playTune(){if(!mOn||!actx)return;var b=.64,t0=actx.currentTime+.1,t=t0;
   TUNE.forEach(function(n){bell(n[0]*2,t,Math.max(1.4,n[1]*b*1.9),.05);t+=n[1]*b;});
   BARS.split("").forEach(function(c,i){CH[c].forEach(function(f,k){bell(f,t0+(i*3+k)*b,2.2,k?.016:.026);});});
   mT=setTimeout(playTune,(BARS.length*3*b+2.5)*1000);}
-sb.addEventListener("click",function(){mOn=!mOn;sb.setAttribute("aria-pressed",String(mOn));sb.lastElementChild.textContent=mOn?t9n("Музику увімкнено"):t9n("Музику вимкнено");clearTimeout(mT);
-  if(mOn){try{actx=new(window.AudioContext||window.webkitAudioContext)();actx.resume();mOut=actx.createGain();mOut.gain.value=.9;var lp=actx.createBiquadFilter();lp.type="lowpass";lp.frequency.value=5200;var dl=actx.createDelay(1),fb=actx.createGain(),wet=actx.createGain();dl.delayTime.value=.36;fb.gain.value=.34;wet.gain.value=.3;mOut.connect(lp);lp.connect(actx.destination);lp.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(wet);wet.connect(actx.destination);playTune();}catch(e){mOn=false;}}else if(actx){actx.close();actx=null;}});
+sb.addEventListener("click",function(){mOn=!mOn;sb.setAttribute("aria-pressed",String(mOn));sb.lastElementChild.textContent=mOn?t9n("Музику увімкнено"):t9n("Музику вимкнено");
+  if(mOn)musPlay();else musStop();});
 var lastTrail=0;window.addEventListener("pointermove",function(e){var n=performance.now();if(reduce||n-lastTrail<20||e.pointerType==="touch")return;lastTrail=n;SP.push({x:e.clientX+(Math.random()-.5)*28,y:e.clientY+(Math.random()-.5)*28,vx:(Math.random()-.5)*70,vy:-20-Math.random()*55,l:.85,r:1+Math.random()*2.300});SP.push({x:e.clientX,y:e.clientY,vx:(Math.random()-.5)*30,vy:-10-Math.random()*30,l:.55,r:.8+Math.random()*1.4});});
 
 /* ---- snow globe ---- */
@@ -1359,6 +1367,21 @@ var li=0;function cycle(){if(performance.now()-lastSay>6500||li===0){say(LINES[l
     [].forEach.call(kg.querySelectorAll("b"),function(b){b.addEventListener("click",function(){var r=b.getBoundingClientRect();if(typeof burst==="function")burst(r.left+r.width/2,r.top+r.height/2,12);});});}
   try{new MutationObserver(function(){if(!kid.hidden)requestAnimationFrame(buildKG);}).observe(kid,{attributes:true,attributeFilter:["hidden"]});}catch(_){}
   window.addEventListener("resize",function(){if(!kid.hidden)buildKG();});
+})();
+
+/* v34: music — two licensed tracks in turn, quieter during the call, with a credit note when each starts */
+(function(){
+  var TR=[{src:"music-carol.mp3",title:"Carol of the Bells",by:"Audionautix / Jason Shaw",lic:"CC BY 4.0",licUrl:"https://creativecommons.org/licenses/by/4.0/",url:"https://audionautix.com"},
+          {src:"music-wewish.mp3",title:"We Wish You a Merry Christmas",by:"Kevin MacLeod",lic:"CC BY 3.0",licUrl:"https://creativecommons.org/licenses/by/3.0/",url:"https://incompetech.com"}];
+  var au=new Audio(),idx=0,on=false,vol=.5,target=.5,fadeT=0,credT=0;au.preload="none";
+  var cred=document.getElementById("mcred");
+  function show(t){if(!cred)return;cred.innerHTML='<span class="mcn">♪</span><span><b>'+t.title+'</b><br><a href="'+t.url+'" target="_blank" rel="noopener">'+t.by+'</a> · <a href="'+t.licUrl+'" target="_blank" rel="noopener">'+t.lic+'</a></span>';cred.classList.add("on");clearTimeout(credT);credT=setTimeout(function(){cred.classList.remove("on");},6000);}
+  function fadeTo(v,ms,done){clearInterval(fadeT);var s=au.volume,t0=performance.now();fadeT=setInterval(function(){var k=Math.min(1,(performance.now()-t0)/ms);au.volume=Math.max(0,Math.min(1,s+(v-s)*k));if(k>=1){clearInterval(fadeT);if(done)done();}},40);}
+  function load(i){idx=i%TR.length;au.src=TR[idx].src;}
+  au.addEventListener("ended",function(){if(!on)return;load(idx+1);au.volume=target;var p=au.play();if(p&&p.catch)p.catch(function(){});show(TR[idx]);});
+  window.musPlay=function(){on=true;if(!au.src)load(0);au.volume=0;var p=au.play();if(p&&p.catch)p.catch(function(){on=false;sb.setAttribute("aria-pressed","false");});fadeTo(target,900);show(TR[idx]);};
+  window.musStop=function(){on=false;fadeTo(0,500,function(){au.pause();});cred&&cred.classList.remove("on");};
+  window.musDuck=function(s){target=s==="call"?.18:.5;if(on)fadeTo(target,800);};
 })();
 </script>
 </body>
