@@ -1434,6 +1434,9 @@ var li=0;function cycle(){if(performance.now()-lastSay>6500||li===0){say(LINES[l
     else{on=false;for(var n in V){try{V[n].pause();V[n].classList.remove("on");}catch(_){}}cur=null;}
   };
 })();
+
+/* v38: static Santa — no clips */
+(function(){window.mkOn=function(){};})();
 </script>
 </body>
 </html>
