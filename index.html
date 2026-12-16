@@ -865,6 +865,22 @@ html[lang="en"] .hero h1{font-size:min(6vw,11.4vh)}
 .mcred a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .mcred .mcn{font-size:18px;line-height:1;color:#ffd98a}
 @media (max-width:600px){.mcred{top:68px;right:12px}}
+
+/* v37 Santa at the table: the figure box is the 16:9 scene, sized to cover the call tile */
+.tile.nick .nimg.fig{left:var(--fx,0px)!important;top:var(--fy,0px)!important;right:auto!important;bottom:auto!important;width:var(--fw,100%)!important;height:var(--fh,100%)!important;aspect-ratio:auto!important;margin:0!important;transform:none!important;filter:none!important;animation:none!important}
+.tile.nick .nimg.fig img{object-fit:cover!important;animation:none}
+.scv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;pointer-events:none;transition:opacity .45s ease}
+.scv.on{opacity:1}
+.tile.nick.magic .nimg.fig .scv.on{animation:fglow 1.600s ease-out both}
+.fig .blush.l{left:46.600%}.fig .blush.r{left:53.650%}.fig .blush{top:33.700%}
+.fig .sglow,.sring{left:59.900%;top:33.800%}
+/* postcard: the scene photo fills the frame, also on phones */
+.pimg img{object-fit:cover!important;object-position:50% 40%}
+@media (max-aspect-ratio:1/1){.pimg img{inset:0!important;left:0!important;top:0!important;width:100%!important;height:100%!important;transform:none!important}}
+.tile.nick .fig .hs{width:3.400%;margin:-1.700% 0 0 -1.700%}
+.tile.nick .fig .hs.big{width:4.200%;margin:-2.100% 0 0 -2.100%}
+.tile.nick .fig .blush{width:4.400%;margin:-2.200% 0 0 -2.200%}
+.tile.nick .fig .sglow{width:15%;margin:-7.500% 0 0 -7.500%}
 </style>
 </head>
 <body>
@@ -905,7 +921,7 @@ html[lang="en"] .hero h1{font-size:min(6vw,11.4vh)}
   <section class="callv nochat" id="callv" aria-hidden="true" aria-labelledby="ch">
     <div class="chead"><h2 id="ch">Розмова із Санта Клаусом</h2><span class="rec mono"><i></i><span id="timer">00:00</span></span></div>
     <div class="room">
-      <div class="tile nick" id="nt"><div class="nbg" aria-hidden="true"></div><div class="nwash" aria-hidden="true"></div><div class="nimg fig" id="nimg"><img src="mk-call.webp" alt="Санта Клаус вітається"><i class="blush l"></i><i class="blush r"></i><i class="sglow"></i><i class="sring"></i><i class="sring b"></i><button class="hs" id="hsn" type="button" aria-label="Ніс Санти" style="left:50.000%;top:27.600%"></button><button class="hs" id="hsl" type="button" aria-label="Ліва щока Санти" style="left:42.100%;top:27.300%"></button><button class="hs" id="hsr" type="button" aria-label="Права щока Санти" style="left:58.300%;top:27.300%"></button><button class="hs big" id="hss" type="button" aria-label="Помпон Санти" style="left:72.400%;top:30.900%"></button></div><span class="tl mono">Санта Клаус</span><div class="lsn" aria-hidden="true"><span class="lsi"><i class="lsr"></i><i class="lsr b"></i><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.500a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0v-5a3 3 0 0 0-3-3ZM5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3M8.500 21h7" stroke="currentColor" stroke-width="1.8"/><path class="slash" d="M4 3.5l16 17" stroke="currentColor" stroke-width="2"/></svg></span><span class="lst on">Санта слухає — говори!</span><span class="lst off">Увімкни мікрофон</span></div><span class="tr mono" id="nstat">З'єднуємо</span>
+      <div class="tile nick" id="nt"><div class="nbg" aria-hidden="true"></div><div class="nwash" aria-hidden="true"></div><div class="nimg fig" id="nimg"><img src="mk-call.webp" alt="Санта Клаус вітається"><i class="blush l"></i><i class="blush r"></i><i class="sglow"></i><i class="sring"></i><i class="sring b"></i><button class="hs" id="hsn" type="button" aria-label="Ніс Санти" style="left:50.100%;top:32.400%"></button><button class="hs" id="hsl" type="button" aria-label="Ліва щока Санти" style="left:46.600%;top:33.800%"></button><button class="hs" id="hsr" type="button" aria-label="Права щока Санти" style="left:53.650%;top:33.500%"></button><button class="hs big" id="hss" type="button" aria-label="Помпон Санти" style="left:59.900%;top:33.800%"></button></div><span class="tl mono">Санта Клаус</span><div class="lsn" aria-hidden="true"><span class="lsi"><i class="lsr"></i><i class="lsr b"></i><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.500a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0v-5a3 3 0 0 0-3-3ZM5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3M8.500 21h7" stroke="currentColor" stroke-width="1.8"/><path class="slash" d="M4 3.5l16 17" stroke="currentColor" stroke-width="2"/></svg></span><span class="lst on">Санта слухає — говори!</span><span class="lst off">Увімкни мікрофон</span></div><span class="tr mono" id="nstat">З'єднуємо</span>
         <p class="subt" id="capt" aria-live="polite"></p>
         <div class="pip"><span class="ini" id="ini">С</span><span class="pl mono" id="yname">Ти</span><span class="vh" id="ycam">Камера вимкнена</span></div>
       </div>
@@ -1197,7 +1213,7 @@ gEl.addEventListener("pointerdown",function(e){e.preventDefault();gD={x:e.client
 gEl.addEventListener("pointermove",function(e){if(!gD)return;var S=gEl.clientWidth,lim=S*.16,dx=e.clientX-gD.x,dy=e.clientY-gD.y,L=Math.hypot(dx,dy),k=L>0?(lim*(1-Math.exp(-L/lim)))/L:0;gp.tx=dx*k;gp.ty=dy*k*.6;var sp=Math.hypot(e.clientX-gD.lx,e.clientY-gD.ly)/S;energy=Math.min(1,energy+sp*1.5);gD.lx=e.clientX;gD.ly=e.clientY;});
 function gUp(){if(gD){gD=null;gp.tx=0;gp.ty=0;}}gEl.addEventListener("pointerup",gUp);gEl.addEventListener("pointercancel",gUp);
 gEl.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();gp.vx+=(Math.random()<.5?-1:1)*900;energy=1;if(state==="shake")setMagic(magic+.2);}});
-document.getElementById("skip").addEventListener("click",enter);document.getElementById("ccb").addEventListener("click",function(){var on=this.getAttribute("aria-pressed")!=="true";this.setAttribute("aria-pressed",String(on));this.lastElementChild.textContent=t9n("Субтитри ")+(on?t9n("увімк."):t9n("вимк."));document.getElementById("callv").classList.toggle("cc",on);});document.getElementById("hss").addEventListener("click",function(){var r=this.getBoundingClientRect(),g=document.querySelector(".sglow");g.classList.add("on");var fg=document.getElementById("nimg"),fr=fg.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;burst(cx,cy,44);[0,1,2,3,4,5].forEach(function(k){setTimeout(function(){burst(fr.left+fr.width*.724,fr.top+fr.height*.309,10);},90+k*90);});[0,1,2,3,4,5,6,7].forEach(function(k){setTimeout(function(){var a=k/8*6.283;burst(cx+Math.cos(a)*r.width*.9,cy+Math.sin(a)*r.width*.9,7);},260+k*55);});nt.classList.remove("magic");void nt.offsetWidth;nt.classList.add("magic");setTimeout(function(){g.classList.remove("on");},1500);setTimeout(function(){nt.classList.remove("magic");},1700);});["hsn","hsl","hsr","hss"].forEach(function(id){document.getElementById(id).addEventListener("click",function(){this.blur();});});var nimg=document.getElementById("nimg");document.getElementById("hsn").addEventListener("click",function(e){var r=this.getBoundingClientRect();gifts(r.left+r.width/2,r.top+r.height/2);nimg.classList.remove("boop");void nimg.offsetWidth;nimg.classList.add("boop");});[["hsl","l"],["hsr","r"]].forEach(function(p){document.getElementById(p[0]).addEventListener("click",function(){var r=this.getBoundingClientRect(),b=document.querySelector(".blush."+p[1]);b.classList.add("on");burst(r.left+r.width/2,r.top+r.height/2,12);setTimeout(function(){b.classList.remove("on");},900);});});
+document.getElementById("skip").addEventListener("click",enter);document.getElementById("ccb").addEventListener("click",function(){var on=this.getAttribute("aria-pressed")!=="true";this.setAttribute("aria-pressed",String(on));this.lastElementChild.textContent=t9n("Субтитри ")+(on?t9n("увімк."):t9n("вимк."));document.getElementById("callv").classList.toggle("cc",on);});document.getElementById("hss").addEventListener("click",function(){var r=this.getBoundingClientRect(),g=document.querySelector(".sglow");g.classList.add("on");var fg=document.getElementById("nimg"),fr=fg.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;burst(cx,cy,44);[0,1,2,3,4,5].forEach(function(k){setTimeout(function(){burst(fr.left+fr.width*.599,fr.top+fr.height*.338,10);},90+k*90);});[0,1,2,3,4,5,6,7].forEach(function(k){setTimeout(function(){var a=k/8*6.283;burst(cx+Math.cos(a)*r.width*.9,cy+Math.sin(a)*r.width*.9,7);},260+k*55);});nt.classList.remove("magic");void nt.offsetWidth;nt.classList.add("magic");setTimeout(function(){g.classList.remove("on");},1500);setTimeout(function(){nt.classList.remove("magic");},1700);});["hsn","hsl","hsr","hss"].forEach(function(id){document.getElementById(id).addEventListener("click",function(){this.blur();});});var nimg=document.getElementById("nimg");document.getElementById("hsn").addEventListener("click",function(e){var r=this.getBoundingClientRect();gifts(r.left+r.width/2,r.top+r.height/2);nimg.classList.remove("boop");void nimg.offsetWidth;nimg.classList.add("boop");});[["hsl","l"],["hsr","r"]].forEach(function(p){document.getElementById(p[0]).addEventListener("click",function(){var r=this.getBoundingClientRect(),b=document.querySelector(".blush."+p[1]);b.classList.add("on");burst(r.left+r.width/2,r.top+r.height/2,12);setTimeout(function(){b.classList.remove("on");},900);});});
 function askMotion(){var mb=document.getElementById("motb"),tch=matchMedia("(pointer:coarse)").matches;try{if(window.DeviceMotionEvent&&typeof DeviceMotionEvent.requestPermission==="function"){DeviceMotionEvent.requestPermission().then(function(r){mb.hidden=(r==="granted")||!tch;}).catch(function(){mb.hidden=!tch;});}}catch(_){}}
 document.getElementById("motb").addEventListener("click",askMotion);
 var lastA=null,lastVib=0;window.addEventListener("devicemotion",function(e){var l=e.acceleration,a=e.accelerationIncludingGravity,dx=0,dy=0,m=0;
@@ -1389,6 +1405,34 @@ var li=0;function cycle(){if(performance.now()-lastSay>6500||li===0){say(LINES[l
   window.musPlay=function(){on=true;if(!au.src)load(0);au.volume=0;var p=au.play();if(p&&p.catch)p.catch(function(){on=false;sb.setAttribute("aria-pressed","false");});fadeTo(target,900);show(TR[idx]);};
   window.musStop=function(){on=false;fadeTo(0,500,function(){au.pause();});cred&&cred.classList.remove("on");};
   window.musDuck=function(s){target=s==="call"?.18:.5;if(on)fadeTo(target,800);};
+})();
+
+/* v37: scene clips (Santa at the table) — plain H.264, cross-faded by call state */
+(function(){
+  var fig=document.getElementById("nimg"),nt=document.getElementById("nt"),stat=document.getElementById("nstat");
+  var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.sizeFig=function(){var tw=nt.clientWidth,th=nt.clientHeight;if(!tw||!th)return;var s=Math.max(tw/1600,th/900),w=1600*s,h=900*s,cx=.5;
+    var x=Math.min(0,Math.max(tw-w,tw/2-w*cx)),y=(th-h)/2;
+    fig.style.setProperty("--fw",w.toFixed(1)+"px");fig.style.setProperty("--fh",h.toFixed(1)+"px");fig.style.setProperty("--fx",x.toFixed(1)+"px");fig.style.setProperty("--fy",y.toFixed(1)+"px");};
+  try{new ResizeObserver(function(){sizeFig();}).observe(nt);}catch(_){window.addEventListener("resize",sizeFig);}
+  sizeFig();
+  var V={},made=false,cur=null,on=false,want="idle";
+  function make(){if(made||reduce)return;made=true;var img=fig.querySelector("img");
+    ["idle","listen","talk","greet"].forEach(function(n){var v=document.createElement("video");v.className="scv";v.muted=true;v.defaultMuted=true;v.setAttribute("muted","");v.setAttribute("playsinline","");v.playsInline=true;v.loop=n!=="greet";v.preload="auto";v._n=n;v.setAttribute("aria-hidden","true");v.tabIndex=-1;v.src="mk-"+n+".mp4";fig.insertBefore(v,img.nextSibling);V[n]=v;try{v.load();}catch(_){}});}
+  function show(n){if(!made||!V[n])return;var v=V[n];
+    if(cur===n){if(v.paused){var q=v.play();if(q&&q.catch)q.catch(function(){});}return;}
+    var old=cur?V[cur]:null;cur=n;try{v.currentTime=0;}catch(_){}var p=v.play();if(p&&p.catch)p.catch(function(){});
+    var done=false;function reveal(){if(done||cur!==n)return;done=true;v.classList.add("on");
+      if(old)setTimeout(function(){if(V[cur]!==old){old.classList.remove("on");old.pause();}},500);}
+    if(v.readyState>=2)reveal();else{v.addEventListener("loadeddata",reveal,{once:true});v.addEventListener("playing",reveal,{once:true});}}
+  function sync(){if(!on)return;var s=stat.textContent||"";want=(s===t9n("Говорить")||s==="Говорить"||s==="Speaking")?"talk":(s===t9n("Слухає")||s==="Слухає"||s==="Listening")?"listen":(s===t9n("Вітається")||s==="Вітається"||s==="Saying hello")?"greet":"idle";show(want);}
+  try{new MutationObserver(sync).observe(stat,{childList:true,characterData:true,subtree:true});}catch(_){}
+  document.addEventListener("pointerdown",function(){if(on&&cur&&V[cur]&&V[cur].paused){var p=V[cur].play();if(p&&p.catch)p.catch(function(){});}},true);
+  window.mkOn=function(s){
+    if(s==="shake"||s==="call")make();
+    if(s==="call"){on=true;sizeFig();sync();}
+    else{on=false;for(var n in V){try{V[n].pause();V[n].classList.remove("on");}catch(_){}}cur=null;}
+  };
 })();
 </script>
 </body>
